@@ -6,11 +6,10 @@
 <title>Administración — Atelier Nordlys (ejemplo)</title>
 </head>
 <body>
-<!-- Panel de administración Decap CMS.
-     Sin servidor propio: en producción guarda cada cambio como un commit
-     en GitHub (backend github en config.yml); en local usa local_backend
-     con decap-server para demostrar el flujo sin cuenta.
-     Carga la copia local vendor/ si existe (demo sin red) y si no, el CDN. -->
-<script src="vendor/decap-cms.js" onerror="var s=document.createElement('script');s.src='https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js';document.body.appendChild(s)"></script>
+<!-- Panel de administración Sveltia CMS (compatible con la config de Decap).
+     Sin servidor propio: guarda cada cambio como un commit en GitHub
+     (backend github en config.yml). Entrada con token personal de GitHub
+     limitado a este repositorio: sin proxy OAuth ni terceros. -->
+<script src="https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js"></script>
 </body>
 </html>

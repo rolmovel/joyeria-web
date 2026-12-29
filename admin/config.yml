@@ -1,15 +1,14 @@
-# Decap CMS — administración sin servidor propio.
+# Sveltia CMS (compatible Decap) — administración sin servidor propio.
 # Producción: cada guardado es un commit en GitHub (historial y vuelta atrás gratis).
-# TODO al conectar: sustituir el repo placeholder por el real (p. ej. rolmovel/joyeria-web)
-# y configurar la autenticación GitHub de la clienta (ver README).
+# Entrada: token personal de GitHub (fine-grained, solo este repo,
+# Contents read/write), pegado en la pantalla de acceso y guardado solo
+# en el navegador de quien entra. Sin proxy OAuth ni terceros.
+# Para la clienta no técnica, valorar después proxy OAuth propio.
 backend:
   name: github
   repo: rolmovel/joyeria-web
   branch: main
-
-# Demo local sin cuenta: con `npx decap-server` en marcha, el panel guarda
-# directamente en los archivos de esta carpeta. Quitar o dejar: solo actúa en localhost.
-local_backend: true
+  auth_methods: [token]
 
 locale: es
 media_folder: assets/img/uploads
