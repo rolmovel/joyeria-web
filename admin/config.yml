@@ -1,0 +1,114 @@
+# Decap CMS — administración sin servidor propio.
+# Producción: cada guardado es un commit en GitHub (historial y vuelta atrás gratis).
+# TODO al conectar: sustituir el repo placeholder por el real (p. ej. rolmovel/joyeria-web)
+# y configurar la autenticación GitHub de la clienta (ver README).
+backend:
+  name: github
+  repo: rolmovel/joyeria-web
+  branch: main
+
+# Demo local sin cuenta: con `npx decap-server` en marcha, el panel guarda
+# directamente en los archivos de esta carpeta. Quitar o dejar: solo actúa en localhost.
+local_backend: true
+
+locale: es
+media_folder: assets/img/uploads
+public_folder: assets/img/uploads
+
+collections:
+  - name: catalogo
+    label: Catálogo
+    files:
+      - name: productos
+        label: Productos de la galería
+        file: data/products.json
+        fields:
+          - label: Configuración de tienda
+            name: config
+            widget: object
+            fields:
+              - { label: "Modo catálogo (ocultar precios)", name: catalogueMode, widget: boolean, default: true }
+              - { label: Moneda, name: currency, widget: string, default: DKK }
+              - { label: "La tienda abre más adelante", name: shopOpensLater, widget: boolean, default: true }
+          - label: Piezas
+            name: products
+            widget: list
+            add_to_top: true
+            summary: "{{fields.name.da}} · {{fields.sku}}"
+            fields:
+              - { label: Foto de la pieza, name: image, widget: image }
+              - label: Nombre
+                name: name
+                widget: object
+                fields:
+                  - { label: "Nombre (danés)", name: da, widget: string }
+                  - { label: "Nombre (inglés)", name: en, widget: string }
+              - label: Materiales
+                name: materials
+                widget: object
+                fields:
+                  - { label: "Materiales (danés)", name: da, widget: string }
+                  - { label: "Materiales (inglés)", name: en, widget: string }
+              - label: Descripción
+                name: desc
+                widget: object
+                fields:
+                  - { label: "Descripción (danés)", name: da, widget: text }
+                  - { label: "Descripción (inglés)", name: en, widget: text }
+              - label: Colección
+                name: collection
+                widget: select
+                options:
+                  - { label: Kyst, value: kyst }
+                  - { label: Sten, value: sten }
+                  - { label: Arv, value: arv }
+              - label: Categoría
+                name: category
+                widget: select
+                options:
+                  - { label: Anillos, value: rings }
+                  - { label: Collares, value: necklaces }
+                  - { label: Pendientes, value: earrings }
+                  - { label: Pulseras, value: bracelets }
+                  - { label: Encargo, value: bespoke }
+              - { label: "Precio (DKK)", name: priceDKK, widget: number, value_type: int, required: false }
+              - { label: Stock, name: stock, widget: number, value_type: int, default: 1 }
+              - { label: "Se hace por encargo", name: madeToOrder, widget: boolean, default: true }
+              - { label: "Código SKU", name: sku, widget: string }
+              - { label: "Identificador URL (slug)", name: slug, widget: string }
+              - { label: Tipo interno, name: type, widget: hidden, default: ring }
+              - { label: Tono interno, name: hue, widget: hidden, default: 40 }
+              - { label: Color piedra interno, name: stone, widget: hidden, default: "#e8cf9f" }
+              - { label: "Es pieza de muestra", name: sample, widget: boolean, default: false }
+
+  - name: textos
+    label: Textos de la web
+    files:
+      - name: textos_principales
+        label: Textos principales (hero, artesana, colecciones)
+        file: data/texts.json
+        fields:
+          - label: Danés
+            name: da
+            widget: object
+            fields: &textos
+              - { label: "Hero · línea superior", name: heroEyebrow, widget: string }
+              - { label: "Hero · título línea 1", name: heroTitle1, widget: string }
+              - { label: "Hero · título línea 2 (itálica)", name: heroTitle2, widget: string }
+              - { label: "Hero · texto de entrada", name: heroLead, widget: text }
+              - { label: "Manifiesto", name: manifestText, widget: text }
+              - { label: "Colecciones · título", name: colTitle, widget: string }
+              - { label: "Colección Kyst · texto", name: col1P, widget: text }
+              - { label: "Colección Sten · texto", name: col2P, widget: text }
+              - { label: "Colección Arv · texto", name: col3P, widget: text }
+              - { label: "Galería · título", name: galleryTitle, widget: string }
+              - { label: "Artesana · título", name: aboutTitle, widget: string }
+              - { label: "Artesana · párrafo 1", name: aboutP1, widget: text }
+              - { label: "Artesana · párrafo 2", name: aboutP2, widget: text }
+              - { label: "Artesana · cita", name: aboutQuote, widget: text }
+              - { label: "Encargos · título", name: bespokeTitle, widget: string }
+              - { label: "Encargos · texto", name: bespokeP, widget: text }
+          - label: Inglés
+            name: en
+            widget: object
+            fields: *textos

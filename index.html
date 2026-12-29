@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atelier Nordlys — Håndlavede smykker · Eksempel</title>
+<meta name="description" content="Håndlavede smykker i genbrugt guld og sølv. Kollektioner, galleri, bestillingsarbejde og besøg i værkstedet efter aftale. Eksempelweb klar til fremtidig webshop.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='38' r='18' fill='none' stroke='%23a97c50' stroke-width='4'/%3E%3Cpath d='M22 16 L32 6 L42 16 L32 24 Z' fill='%23d8c3a5'/%3E%3C/svg%3E">
+</head>
+<body>
+<div class="demo-bar" data-i18n="demoBar">Eksempelweb med prøvefotos — klar til dine egne billeder, tekster og senere webshop</div>
+
+<header class="site-header" id="siteHeader">
+  <a class="brand" href="#top">Atelier <em>Nordlys</em></a>
+  <nav aria-label="Hovedmenu">
+    <a href="#kollektioner" data-i18n="navCollections">Kollektioner</a>
+    <a href="#galleri" data-i18n="navGallery">Galleri</a>
+    <a href="#vaerksted" data-i18n="navAtelier">Værkstedet</a>
+    <a href="#bestilling" data-i18n="navBespoke">Bestilling</a>
+    <a href="#kontakt" data-i18n="navContact">Kontakt</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Sprog / Language">
+    <button type="button" data-lang="da" class="active">DA</button><span>/</span><button type="button" data-lang="en">EN</button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <img class="hero-img" src="assets/img/6263143.jpg" alt="" fetchpriority="high">
+    <div class="hero-shade"></div>
+    <p class="hero-vertical" data-i18n="heroVertical">Guldsmed · Danmark · Efter aftale</p>
+    <div class="hero-copy">
+      <p class="eyebrow light reveal" data-i18n="heroEyebrow">Håndlavet fra begyndelse til slut</p>
+      <h1 class="reveal"><span data-i18n="heroTitle1">Smykker formet</span><br><em data-i18n="heroTitle2">af lys og metal</em></h1>
+      <p class="hero-lead reveal" data-i18n="heroLead">Hvert stykke bliver til i hånden ved arbejdsbordet — i genbrugt guld og sølv, med sten som udgangspunkt og tid som materiale.</p>
+      <div class="hero-actions reveal">
+        <a class="btn light-btn" href="#kollektioner" data-i18n="heroCta1">Se kollektionerne</a>
+        <a class="btn line-btn" href="#kontakt" data-i18n="heroCta2">Book et besøg</a>
+      </div>
+    </div>
+    <a class="scroll-hint" href="#manifest" aria-label="Scroll"><span></span></a>
+  </section>
+
+  <div class="values" aria-hidden="true">
+    <span data-i18n="value1">Genbrugt guld</span><i>·</i><span data-i18n="value2">Sten med historie</span><i>·</i><span data-i18n="value3">Lavt på bestilling</span><i>·</i><span data-i18n="value4">Arveguld omarbejdet</span><i>·</i><span data-i18n="value5">Besøg efter aftale</span>
+  </div>
+
+  <!-- MANIFEST -->
+  <section class="manifest" id="manifest">
+    <p class="eyebrow reveal" data-i18n="manifestEyebrow">Atelieret</p>
+    <p class="manifest-text reveal" data-i18n="manifestText">Et smykke er ikke et produkt. Det er et lille stykke skulptur, der skal bæres hver dag, patinere med dig — og en dag gives videre.</p>
+  </section>
+
+  <!-- COLLECTIONS -->
+  <section class="section" id="kollektioner">
+    <div class="section-head reveal">
+      <div><p class="eyebrow" data-i18n="colEyebrow">Kollektioner</p>
+      <h2 data-i18n="colTitle">Tre linjer, én hånd</h2></div>
+      <p class="section-note" data-i18n="colNote">Hver kollektion begynder med en iagttagelse — en kystlinje, en sten, et arvestykke — og vokser langsomt, stykke for stykke.</p>
+    </div>
+    <div class="collections">
+      <article class="collection c1 reveal">
+        <a href="#galleri" data-collection-link="kyst"><figure><img src="assets/img/7248760.jpg" alt="" loading="lazy"></figure>
+        <div class="collection-meta"><span>01</span><h3>Kyst</h3><p data-i18n="col1P">Organiske former fra vandkanten. Matteret sølv, bløde kanter, lys der bevæger sig.</p></div></a>
+      </article>
+      <article class="collection c2 reveal">
+        <a href="#galleri" data-collection-link="sten"><figure><img src="assets/img/32382467.jpg" alt="" loading="lazy"></figure>
+        <div class="collection-meta"><span>02</span><h3>Sten</h3><p data-i18n="col2P">Stenen bestemmer formen. Hver fatning bygges omkring den enkelte stens karakter.</p></div></a>
+      </article>
+      <article class="collection c3 reveal">
+        <a href="#galleri" data-collection-link="arv"><figure><img src="assets/img/6143816.jpg" alt="" loading="lazy"></figure>
+        <div class="collection-meta"><span>03</span><h3>Arv</h3><p data-i18n="col3P">Arveguld og gamle sten, smeltet om til nye stykker uden at miste historien.</p></div></a>
+      </article>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="section gallery-section" id="galleri">
+    <div class="section-head reveal">
+      <div><p class="eyebrow" data-i18n="galleryEyebrow">Galleri</p>
+      <h2 data-i18n="galleryTitle">Værker, ikke varer</h2></div>
+      <p class="section-note" data-i18n="catalogueNote">Katalogvisning uden priser. Hvert stykke ligger allerede som produkt bagved, så webshoppen senere kan åbne på samme data — uden at bygge siden om.</p>
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="Kategorier"></div>
+    <div class="grid" id="productGrid"></div>
+  </section>
+
+  <!-- ATELIER / ARTISAN -->
+  <section class="atelier" id="vaerksted">
+    <figure class="atelier-img reveal"><img src="assets/img/6263055.jpg" alt="" loading="lazy">
+      <figcaption data-i18n="atelierCaption">Ved arbejdsbordet — prøvefoto, erstattes af dit eget</figcaption></figure>
+    <div class="atelier-copy reveal">
+      <p class="eyebrow" data-i18n="aboutEyebrow">Om guldsmeden</p>
+      <h2 data-i18n="aboutTitle">Et lille værksted.<br><em>To hænder. Ingen samlebånd.</em></h2>
+      <p data-i18n="aboutP1">Jeg er guldsmed og laver smykker i et lille værksted, hvor hvert stykke bliver savet, loddet, filet og poleret i hånden. Inspirationen kommer fra nordisk lys, kystlinjer og de små uregelmæssigheder, som kun hånden kan lave.</p>
+      <p data-i18n="aboutP2">Jeg arbejder mest i genbrugt 18 karat guld og sterling sølv, ofte med sten, som kunderne selv bringer med. Et møde i værkstedet er altid efter aftale — så der er tid til at tale ordentligt om dit stykke.</p>
+      <blockquote data-i18n="aboutQuote">“Et smykke skal ikke bare ses. Det skal føles rigtigt, hver eneste dag.”</blockquote>
+      <ul class="atelier-facts">
+        <li><strong>100%</strong><span data-i18n="fact1">håndlavet</span></li>
+        <li><strong>18k</strong><span data-i18n="fact2">genbrugt guld</span></li>
+        <li><strong>1</strong><span data-i18n="fact3">stykke ad gangen</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section process" id="proces">
+    <div class="section-head reveal">
+      <div><p class="eyebrow" data-i18n="processEyebrow">Proces</p>
+      <h2 data-i18n="processTitle">Fra samtale til færdigt smykke</h2></div>
+    </div>
+    <ol class="steps">
+      <li class="reveal"><figure><img src="assets/img/6263067.jpg" alt="" loading="lazy"></figure><span>01</span><h3 data-i18n="step1T">Samtale og skitse</h3><p data-i18n="step1P">Vi mødes i værkstedet eller taler sammen, og du får en skitse og en uforpligtende pris.</p></li>
+      <li class="reveal"><figure><img src="assets/img/6262845.jpg" alt="" loading="lazy"></figure><span>02</span><h3 data-i18n="step2T">Formning i hånden</h3><p data-i18n="step2P">Metal saves, formes og loddes ved bordet. Du får billeder undervejs.</p></li>
+      <li class="reveal"><figure><img src="assets/img/6263060.jpg" alt="" loading="lazy"></figure><span>03</span><h3 data-i18n="step3T">Sten og finish</h3><p data-i18n="step3P">Sten fattes, overfladen poleres eller matteres, og stykket kontrolleres i hånden.</p></li>
+      <li class="reveal"><figure><img src="assets/img/6262846.jpg" alt="" loading="lazy"></figure><span>04</span><h3 data-i18n="step4T">Overdragelse</h3><p data-i18n="step4P">Smykket hentes i værkstedet eller sendes forsikret, med plejevejledning.</p></li>
+    </ol>
+  </section>
+
+  <!-- BESPOKE -->
+  <section class="bespoke" id="bestilling">
+    <img src="assets/img/6143816.jpg" alt="" loading="lazy">
+    <div class="bespoke-shade"></div>
+    <div class="bespoke-copy reveal">
+      <p class="eyebrow light" data-i18n="bespokeEyebrow">Bestillingsarbejde · Arveguld</p>
+      <h2 data-i18n="bespokeTitle">Har du guld eller en sten med historie?</h2>
+      <p data-i18n="bespokeP">Mormors ring behøver ikke ligge i en skuffe. Gamle smykker kan smeltes om og blive til et nyt stykke, der bærer historien videre — med samme sten, samme guld, ny form.</p>
+      <a class="btn light-btn" href="#kontakt" data-i18n="bespokeCta">Fortæl om din idé</a>
+    </div>
+  </section>
+
+  <!-- MATERIALS -->
+  <section class="section materials">
+    <div class="section-head reveal">
+      <div><p class="eyebrow" data-i18n="matEyebrow">Materialer</p>
+      <h2 data-i18n="matTitle">Ansvarligt, uden at gøre et nummer ud af det</h2></div>
+    </div>
+    <div class="mat-grid">
+      <article class="reveal"><h3 data-i18n="mat1T">Genbrugt guld</h3><p data-i18n="mat1P">18 karat guld fra genbrugte kilder — og gerne dit eget arveguld, som smeltes om i værkstedet.</p></article>
+      <article class="reveal"><h3 data-i18n="mat2T">Sten med oprindelse</h3><p data-i18n="mat2P">Sten vælges én ad gangen, ofte kundens egne. Nye sten købes fra leverandører, jeg kan stå inde for.</p></article>
+      <article class="reveal"><h3 data-i18n="mat3T">Lavt på bestilling</h3><p data-i18n="mat3P">Intet lager, ingen overskudsproduktion. Dit stykke laves, når du bestiller det — og kun til dig.</p></article>
+    </div>
+    <aside class="shop-note reveal">
+      <span class="shop-badge" data-i18n="shopBadge">Webshop åbner senere</span>
+      <p data-i18n="shopP">Galleriet er bygget som produktkatalog fra dag ét. Når shoppen åbner om et år, tændes priser, kurv og betaling på de samme stykker. Ingen ny hjemmeside, ingen flytning.</p>
+    </aside>
+  </section>
+
+  <!-- CONTACT / APPOINTMENT -->
+  <section class="section contact" id="kontakt">
+    <div class="contact-copy reveal">
+      <p class="eyebrow" data-i18n="contactEyebrow">Kontakt · Besøg efter aftale</p>
+      <h2 data-i18n="contactTitle">Kom forbi værkstedet</h2>
+      <p data-i18n="contactP">Spørgsmål om et stykke, en bestilling eller omarbejdning af arveguld? Skriv her — formularen samler din besked, klar til at sende. Besøg i værkstedet er efter aftale.</p>
+      <ul class="contact-list">
+        <li><span data-i18n="contactMail">E-mail</span><strong>hej@eksempel.dk</strong></li>
+        <li><span data-i18n="contactStudio">Værksted</span><strong data-i18n="contactCity">Efter aftale · Danmark</strong></li>
+        <li><span>Instagram</span><strong>@dit.navn.her</strong></li>
+      </ul>
+    </div>
+    <form id="contactForm" class="reveal">
+      <label><span data-i18n="formName">Dit navn</span><input name="name" required autocomplete="name"></label>
+      <label><span data-i18n="formEmail">Din e-mail</span><input name="email" type="email" required autocomplete="email"></label>
+      <label><span data-i18n="formTopic">Hvad drejer det sig om?</span><select name="topic" id="topicSelect"></select></label>
+      <label><span data-i18n="formMsg">Besked</span><textarea name="message" rows="5" required></textarea></label>
+      <button class="btn dark-btn" type="submit" data-i18n="formSend">Send besked</button>
+      <p class="form-note" id="formNote" role="status"></p>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-brand">Atelier <em>Nordlys</em></div>
+  <p data-i18n="footerNote">Eksempelweb — navn, tekster, stykker og fotos er prøver, klar til at blive dine egne.</p>
+  <details class="credits">
+    <summary data-i18n="creditsTitle">Fotokreditering (prøvefotos)</summary>
+    <ul>
+      <li>Taller y proceso / Værksted og proces: Tima Miroshnichenko — Pexels (6263143, 6263055, 6262845, 6262846, 6263060, 6263067)</li>
+      <li>Kollektion Kyst: alleksana — Pexels (7248760)</li>
+      <li>Kollektion Sten: kjewelry accessories — Pexels (32382467)</li>
+      <li>Kollektion Arv: cottonbro studio — Pexels (6143816)</li>
+      <li>Halskæde på porcelæn: Aesthetics Life — Pexels (16664386)</li>
+      <li>Øreringe med perler: Eugenia Remark — Pexels (23495778)</li>
+      <li>Guldøreringe på silke: Nati — Pexels (28716773)</li>
+      <li>Hænder med armring: Olya Prutskova — Pexels (8469153)</li>
+    </ul>
+  </details>
+</footer>
+
+<dialog id="productDialog" aria-labelledby="dialogTitle">
+  <button class="dialog-close" id="dialogClose" aria-label="Luk">×</button>
+  <div id="dialogBody"></div>
+</dialog>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

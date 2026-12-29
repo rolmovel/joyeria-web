@@ -1,0 +1,243 @@
+{
+  "config": {
+    "catalogueMode": true,
+    "currency": "DKK",
+    "shopOpensLater": true
+  },
+  "products": [
+    {
+      "sku": "AN-R001",
+      "slug": "nordlys-ring",
+      "category": "rings",
+      "type": "ring",
+      "hue": 42,
+      "stone": "#cfe0da",
+      "name": {
+        "da": "Nordlys-ring",
+        "en": "Nordlys ring"
+      },
+      "materials": {
+        "da": "18k genbrugt guld · akvamarin",
+        "en": "18k recycled gold · aquamarine"
+      },
+      "desc": {
+        "da": "Håndformet ring med en lys akvamarin, fattet lavt så den kan bæres hver dag.",
+        "en": "Hand-formed ring with a pale aquamarine, set low for everyday wear."
+      },
+      "priceDKK": 8900,
+      "stock": 1,
+      "madeToOrder": true,
+      "image": "assets/img/6263143.jpg",
+      "collection": "sten",
+      "sample": true
+    },
+    {
+      "sku": "AN-R002",
+      "slug": "kyst-ring",
+      "category": "rings",
+      "type": "ring",
+      "hue": 210,
+      "stone": "#e9f0ec",
+      "name": {
+        "da": "Kyst-ring",
+        "en": "Coast ring"
+      },
+      "materials": {
+        "da": "Sterling sølv · hvid safir",
+        "en": "Sterling silver · white sapphire"
+      },
+      "desc": {
+        "da": "Organisk sølvring inspireret af vandkanten, med matteret overflade.",
+        "en": "Organic silver ring inspired by the shoreline, matte finish."
+      },
+      "priceDKK": 3400,
+      "stock": 3,
+      "madeToOrder": true,
+      "image": "assets/img/6143816.jpg",
+      "collection": "kyst",
+      "sample": true
+    },
+    {
+      "sku": "AN-N001",
+      "slug": "draabe-halskaede",
+      "category": "necklaces",
+      "type": "necklace",
+      "hue": 160,
+      "stone": "#bcd4c8",
+      "name": {
+        "da": "Dråbe-halskæde",
+        "en": "Droplet necklace"
+      },
+      "materials": {
+        "da": "18k guld · grøn turmalin",
+        "en": "18k gold · green tourmaline"
+      },
+      "desc": {
+        "da": "En enkelt dråbe på fin kæde — det stykke, der passer til alt.",
+        "en": "A single droplet on a fine chain — the piece that goes with everything."
+      },
+      "priceDKK": 6200,
+      "stock": 2,
+      "madeToOrder": false,
+      "image": "assets/img/16664386.jpg",
+      "collection": "kyst",
+      "sample": true
+    },
+    {
+      "sku": "AN-N002",
+      "slug": "maanesten-vedhaeng",
+      "category": "necklaces",
+      "type": "necklace",
+      "hue": 260,
+      "stone": "#e6e2f2",
+      "name": {
+        "da": "Månesten-vedhæng",
+        "en": "Moonstone pendant"
+      },
+      "materials": {
+        "da": "Sterling sølv · månesten",
+        "en": "Sterling silver · moonstone"
+      },
+      "desc": {
+        "da": "Månesten, der skifter farve med lyset, indfattet i hånden.",
+        "en": "Moonstone that shifts with the light, set by hand."
+      },
+      "priceDKK": 4100,
+      "stock": 0,
+      "madeToOrder": true,
+      "image": "assets/img/7248760.jpg",
+      "collection": "sten",
+      "sample": true
+    },
+    {
+      "sku": "AN-E001",
+      "slug": "bue-oereringe",
+      "category": "earrings",
+      "type": "earrings",
+      "hue": 36,
+      "stone": "#d8c3a5",
+      "name": {
+        "da": "Bue-øreringe",
+        "en": "Arc earrings"
+      },
+      "materials": {
+        "da": "18k genbrugt guld",
+        "en": "18k recycled gold"
+      },
+      "desc": {
+        "da": "Enkle buer, der fanger lyset ved hvert skridt.",
+        "en": "Simple arcs that catch the light as you move."
+      },
+      "priceDKK": 4800,
+      "stock": 4,
+      "madeToOrder": false,
+      "image": "assets/img/28716773.jpg",
+      "collection": "kyst",
+      "sample": true
+    },
+    {
+      "sku": "AN-E002",
+      "slug": "perle-oereringe",
+      "category": "earrings",
+      "type": "earrings",
+      "hue": 20,
+      "stone": "#f2ead9",
+      "name": {
+        "da": "Perle-øreringe",
+        "en": "Pearl earrings"
+      },
+      "materials": {
+        "da": "Sterling sølv · ferskvandsperler",
+        "en": "Sterling silver · freshwater pearls"
+      },
+      "desc": {
+        "da": "Håndvalgte perler på sølvstifter — klassiske, men aldrig stive.",
+        "en": "Hand-matched pearls on silver posts — classic, never stiff."
+      },
+      "priceDKK": 2600,
+      "stock": 5,
+      "madeToOrder": false,
+      "image": "assets/img/23495778.jpg",
+      "collection": "arv",
+      "sample": true
+    },
+    {
+      "sku": "AN-B001",
+      "slug": "armring-fjord",
+      "category": "bracelets",
+      "type": "bracelet",
+      "hue": 190,
+      "stone": "#cfe0da",
+      "name": {
+        "da": "Fjord-armring",
+        "en": "Fjord bracelet"
+      },
+      "materials": {
+        "da": "Sterling sølv, hamret",
+        "en": "Sterling silver, hammered"
+      },
+      "desc": {
+        "da": "Hamret armring med små facetter, der glimter som vand.",
+        "en": "Hammered bangle with small facets that glint like water."
+      },
+      "priceDKK": 3900,
+      "stock": 2,
+      "madeToOrder": true,
+      "image": "assets/img/8469153.jpg",
+      "collection": "kyst",
+      "sample": true
+    },
+    {
+      "sku": "AN-B002",
+      "slug": "armring-guldbaand",
+      "category": "bracelets",
+      "type": "bracelet",
+      "hue": 44,
+      "stone": "#e8cf9f",
+      "name": {
+        "da": "Guldbånd-armring",
+        "en": "Gold band bracelet"
+      },
+      "materials": {
+        "da": "18k genbrugt guld",
+        "en": "18k recycled gold"
+      },
+      "desc": {
+        "da": "Et roligt, tungt bånd — lavet til at blive på armen i årevis.",
+        "en": "A calm, weighty band — made to stay on the wrist for years."
+      },
+      "priceDKK": 12400,
+      "stock": 1,
+      "madeToOrder": true,
+      "image": "assets/img/16664386.jpg",
+      "collection": "arv",
+      "sample": true
+    },
+    {
+      "sku": "AN-X001",
+      "slug": "arveguld-omarbojdet",
+      "category": "bespoke",
+      "type": "ring",
+      "hue": 28,
+      "stone": "#f0dcb2",
+      "name": {
+        "da": "Arveguld, omarbejdet",
+        "en": "Heirloom gold, remade"
+      },
+      "materials": {
+        "da": "Kundens eget guld · arvet sten",
+        "en": "Client's own gold · inherited stone"
+      },
+      "desc": {
+        "da": "Bestillingsarbejde: mormors ring blev til en ny ring med samme sten.",
+        "en": "Bespoke work: a grandmother's ring remade, keeping the same stone."
+      },
+      "priceDKK": null,
+      "stock": 0,
+      "madeToOrder": true,
+      "image": "assets/img/32382467.jpg",
+      "collection": "arv",
+      "sample": true
+    }
+  ]
+}

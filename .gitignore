@@ -1,0 +1,2 @@
+# Copia local de Decap CMS para la demo sin red; en producción se carga del CDN.
+admin/vendor/
